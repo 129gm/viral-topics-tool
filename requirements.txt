@@ -1,0 +1,7 @@
+streamlit
+requests
+youtube-transcript-api
+keybert
+transformers
+torch
+sentence-transformers
